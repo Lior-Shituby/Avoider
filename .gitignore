@@ -1,0 +1,5 @@
+# Machine-specific editor settings (contains local paths)
+.vscode/
+
+# Godot cache (also ignored inside new-game-project/)
+.godot/
